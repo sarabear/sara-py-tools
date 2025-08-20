@@ -1,0 +1,8 @@
+logs/
+
+venv/
+
+### IntelliJ ###
+.idea
+
+**/.DS_Store

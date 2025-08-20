@@ -1,0 +1,15 @@
+{
+    "aliyun": {
+        "access_key_id": "your_access_key_id",
+        "access_key_secret": "your_access_key_secret",
+        "region_id": "cn-hangzhou"
+    },
+    "ipv6_config": [
+        {
+            "suffix": "aaaa:bbbb:cccc:dddd",
+            "domain": "xxxx.com",
+            "rr": "ip1"
+        }
+    ],
+    "log_level": "INFO"
+}
